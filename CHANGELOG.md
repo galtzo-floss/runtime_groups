@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.6] - 2026-12-04
+
+- TAG: [v0.1.6][0.1.6t]
+- COVERAGE: 99.22% -- 127/128 lines in 6 files
+- BRANCH COVERAGE: 96.88% -- 31/32 branches in 6 files
+- 93.55% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 58 project files since the last release:
   - code and tests (1)
   - configuration (1)
@@ -42,17 +59,11 @@ Please file a bug if you notice a violation of semantic versioning.
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false` and `Jitujoshi71/soft-fail`) so macOS runner starvation does not turn the Current MRI badge red.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.1.5] - 2026-11-11
 
@@ -220,7 +231,9 @@ Please file a bug if you notice a violation of semantic versioning.
   setup-ruby Bundler install path for direct appraisal Gemfiles, avoiding rv
   lockfile parser failures on Git and path dependencies.
 
-[Unreleased]: https://github.com/galtzo-floss/runtime_groups/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/galtzo-floss/runtime_groups/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/galtzo-floss/runtime_groups/compare/v0.1.5...v0.1.6
+[0.1.6t]: https://github.com/galtzo-floss/runtime_groups/releases/tag/v0.1.6
 [0.1.5]: https://github.com/galtzo-floss/runtime_groups/compare/v0.1.4...v0.1.5
 [0.1.5t]: https://github.com/galtzo-floss/runtime_groups/releases/tag/v0.1.5
 [0.1.4]: https://github.com/galtzo-floss/runtime_groups/compare/v0.1.3...v0.1.4
