@@ -98,13 +98,13 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 <h3 id="changed-1">Changed</h3>
 
 <ul>
-  <li>[kc] kettle-jem/template: updated 58 project files since the last release:
+  <li>[kc] kettle-jem/template: updated 70 project files since the last release:
     <ul>
       <li>code and tests (1)</li>
       <li>configuration (1)</li>
-      <li>dependencies (26)</li>
-      <li>documentation (3)</li>
-      <li>other (4)</li>
+      <li>dependencies (35)</li>
+      <li>documentation (4)</li>
+      <li>other (6)</li>
       <li>workflows (23)</li>
     </ul>
   </li>
@@ -116,9 +116,13 @@ PATH remotes stay relative and checkout-independent.</li>
   <li>kettle-jem-template-20261203-006 - Trimmed generated <code>AGENTS.md</code> to ~4k<br>
 characters by removing duplicate sections, a hardcoded local path, and<br>
 IDE-specific tool names.</li>
-  <li>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
+  <li>
+    <p>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
 Windows) out of <code>.github/workflows/current.yml</code> into <code>.github/workflows/platforms.yml</code><br>
-(with <code>fail-fast: false</code> and <code>Jitujoshi71/soft-fail</code>) so macOS runner starvation does not turn the Current MRI badge red.</li>
+(with <code>fail-fast: false</code> and <code>Jitujoshi71/soft-fail</code>) so macOS runner starvation does not turn the Current MRI badge red.</p>
+  </li>
+  <li>kettle-jem-template-20261204-001 - Documented the <code>autoload</code> library-loading<br>
+convention and the <code>kettle-jem</code>-managed <code>version.rb</code> <code>require_relative</code> exception in <code>AGENTS.md</code>.</li>
 </ul>
 
 <h3 id="removed-1">Removed</h3>
