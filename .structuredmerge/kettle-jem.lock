@@ -11,6 +11,7 @@ template_state:
     - ".simplecov"
     - AGENTS.md
     - Gemfile
+    - README.md
     - gemfiles/modular/coverage_local.gemfile
     - gemfiles/modular/documentation_local.gemfile
     - gemfiles/modular/style_local.gemfile
@@ -628,7 +629,7 @@ files:
   CHANGELOG.md:
     recipe: template_source_application_CHANGELOG_md
     action: write
-    dest_sha256: 69d02cd77ec9ac263830180757695f7bb19e0900f8f857cbdf8400e5e87a99a7
+    dest_sha256: c15b2777062cec076f5c35baf2d971003ea6772d87de0d504fdcabae72f59fb3
     input_fingerprint: bcd658b11be82c78dcc3d324b0565d78657b0d5d56d5ec084e94e498c6159c0f
     template_sources:
     - CHANGELOG.md.example
@@ -691,7 +692,7 @@ files:
   README.md:
     recipe: template_source_application_README_md
     action: write
-    dest_sha256: 8b90be65a3246691beeddc767d6fcae07768abfcae8779e917388ebaa509de18
+    dest_sha256: a0aeed431577a1e6541132f5e58f7c9c6e5858b3fb6d86b9d14b93dd55d07b8e
     input_fingerprint: 4149b6fb89867978d20325b20adc85d882818121282a1335181ff236a38c88bc
     template_sources:
     - README.md.example

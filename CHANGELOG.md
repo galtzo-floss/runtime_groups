@@ -22,8 +22,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 9 project files since the last release:
+- [kc] kettle-jem/template: updated 10 project files since the last release:
   - dependencies (7)
+  - documentation (1)
   - other (2)
 
 - kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
