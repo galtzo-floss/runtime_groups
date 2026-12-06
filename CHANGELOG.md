@@ -22,14 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 29 project files since the last release:
-  - dependencies (7)
-  - other (2)
-  - workflows (20)
-
-- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
-  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
-
 ### Deprecated
 
 ### Removed
@@ -37,6 +29,23 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.1.7] - 2026-12-05
+
+- TAG: [v0.1.7][0.1.7t]
+- COVERAGE: 99.22% -- 127/128 lines in 6 files
+- BRANCH COVERAGE: 96.88% -- 31/32 branches in 6 files
+- 93.55% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 29 project files since the last release:
+  - dependencies (7)
+  - other (2)
+  - workflows (20)
+
+- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
+  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
 ## [0.1.6] - 2026-12-04
 
@@ -241,7 +250,9 @@ Please file a bug if you notice a violation of semantic versioning.
   setup-ruby Bundler install path for direct appraisal Gemfiles, avoiding rv
   lockfile parser failures on Git and path dependencies.
 
-[Unreleased]: https://github.com/galtzo-floss/runtime_groups/compare/v0.1.6...HEAD
+[Unreleased]: https://github.com/galtzo-floss/runtime_groups/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/galtzo-floss/runtime_groups/compare/v0.1.6...v0.1.7
+[0.1.7t]: https://github.com/galtzo-floss/runtime_groups/releases/tag/v0.1.7
 [0.1.6]: https://github.com/galtzo-floss/runtime_groups/compare/v0.1.5...v0.1.6
 [0.1.6t]: https://github.com/galtzo-floss/runtime_groups/releases/tag/v0.1.6
 [0.1.5]: https://github.com/galtzo-floss/runtime_groups/compare/v0.1.4...v0.1.5
